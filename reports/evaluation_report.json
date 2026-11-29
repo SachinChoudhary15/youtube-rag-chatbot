@@ -1,0 +1,30 @@
+{
+    "total_samples": 3,
+    "average_scores": {
+        "keyword_recall": 0.0,
+        "answer_relevance": 0.047619047619047616,
+        "context_precision": 0.0
+    },
+    "results": [
+        {
+            "id": "rag_001",
+            "keyword_recall": 0.0,
+            "answer_relevance": 0.0,
+            "context_precision": 0.0
+        },
+        {
+            "id": "rag_002",
+            "keyword_recall": 0.0,
+            "answer_relevance": 0.0,
+            "context_precision": 0.0
+        },
+        {
+            "id": "rag_003",
+            "keyword_recall": 0.0,
+            "answer_relevance": 0.14285714285714285,
+            "context_precision": 0.0
+        }
+    ],
+    "video_id": 1,
+    "user_id": 1
+}
