@@ -12,6 +12,8 @@ from sqlalchemy import (
     Enum,
     ForeignKey,
     UniqueConstraint,
+    Index,
+    text,
 )
 
 from sqlalchemy.orm import relationship
@@ -65,6 +67,13 @@ class Video(Base):
             "user_id",
             "youtube_video_id",
             name="uq_video_user_youtube_id",
+        ),
+        Index(
+            "uq_videos_unowned_youtube_video_id",
+            "youtube_video_id",
+            unique=True,
+            sqlite_where=text("user_id IS NULL"),
+            postgresql_where=text("user_id IS NULL"),
         ),
     )
 
